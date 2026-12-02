@@ -1,0 +1,16 @@
+{
+  "mcp": {
+    "deepseek-eyes": {
+      "type": "local",
+      "command": ["D:\\GitHub\\deepseek-eyes\\.venv\\Scripts\\python.exe", "-m", "deepseek_eyes"],
+      "environment": {
+        "MODELSCOPE_API_KEY": "your_key_here"
+      },
+      "enabled": true
+    }
+  },
+  "keybinds": {
+    "input_paste": "ctrl+v",
+    "input_paste_image": "alt+v"
+  }
+}
