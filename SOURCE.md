@@ -1,6 +1,6 @@
 # Source provenance
 
-- Local source: `F:\Portable\Projects\GitHub\deepseek-eyes`
+- Local source: `F:\Portable\2-tools\agent\opencode\mcp\deepseek-eyes`
 - Upstream: https://github.com/Shaohan-He/deepseek-eyes
 - Snapshot date: 2026-12-02
 - Uploaded by: luckykhy
